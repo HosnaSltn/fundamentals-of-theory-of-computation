@@ -1,6 +1,6 @@
 # Assignments
 
-Use your student ID to find your assigned questions. Chapter and section numbers refer to the [seventh edition of the course textbook](../textbook/formal-languages-and-automata-7e.pdf).
+Use your student ID to find your assigned questions. Chapter and section numbers refer to the seventh edition of the course textbook.
 
 | Assignment | Textbook chapters and topics | Files |
 | --- | --- | --- |
