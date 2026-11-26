@@ -2,6 +2,18 @@
 
 The six subjects below follow the order of the slide folders. Chapter references are to the [seventh edition of the course textbook](../textbook/formal-languages-and-automata-7e.pdf). Download the `.ppt` decks to open them in PowerPoint or another compatible viewer.
 
+## Slide previews
+
+Select a thumbnail to open its lecture deck.
+
+| [Foundations](#foundations) | [Finite automata and regular languages](#finite-automata-and-regular-languages) | [Context-free languages and pushdown automata](#context-free-languages-and-pushdown-automata) |
+| :---: | :---: | :---: |
+| <a href="01-foundations/languages.ppt"><img src="../assets/slide-preview-foundations.png" width="220" alt="Concatenating two languages, with set notation and an example."></a> | <a href="02-regular-languages/regular-properties.ppt"><img src="../assets/slide-preview-regular-languages.png" width="220" alt="Operations under which regular languages are closed, including union, concatenation, and intersection."></a> | <a href="03-context-free-languages/pda.ppt"><img src="../assets/slide-preview-context-free-languages.png" width="220" alt="A pushdown automaton transition that pops the top symbol from its stack."></a> |
+
+| [Turing machines and language classes](#turing-machines-and-language-classes) | [Decidability and reductions](#decidability-and-reductions) | [Computational complexity](#computational-complexity) |
+| :---: | :---: | :---: |
+| <a href="04-turing-machines/turing.ppt"><img src="../assets/slide-preview-turing-machines.png" width="220" alt="An input string, blank symbols, and a read-write head on a Turing machine tape."></a> | <a href="05-decidability/decidability-reductions.ppt"><img src="../assets/slide-preview-decidability.png" width="220" alt="A reduction from the DFA equivalence problem to the DFA emptiness problem."></a> | <a href="06-complexity/np-complete-reductions.ppt"><img src="../assets/slide-preview-complexity.png" width="220" alt="A graph with four red vertices marked as a vertex cover."></a> |
+
 ## Foundations
 
 A formal language is a set of strings over an alphabet. This unit introduces the notation and proof techniques used to describe strings, languages, and machines throughout the course.
