@@ -7,7 +7,7 @@ This repository brings together the materials for **Fundamentals of Theory of Co
 | Material | What you'll find |
 | --- | --- |
 | [Textbook](#textbook) | The seventh edition of *An Introduction to Formal Languages and Automata*. |
-| [Lecture slides](slides/README.md) | 31 PowerPoint decks arranged by topic, from mathematical preliminaries to NP-completeness. |
+| [Lecture slides](slides/README.md) | 31 PDF slide decks arranged by topic, from mathematical preliminaries to NP-completeness. |
 | [Assignments](assignments/README.md) | Textbook exercise allocations for Assignments 1–4 and the separate Assignment 3 problem set. |
 | [Midterm review](midterm/midterm-review.pdf) | An 18-page Persian review prepared by the TAs, with definitions, worked steps, common mistakes, and a final checklist. |
 | [Problem-solving sessions](#problem-solving-sessions) | Extra questions covered in Sessions 2 and 3. |
@@ -38,4 +38,4 @@ This repository brings together the materials for **Fundamentals of Theory of Co
 
 ## About
 
-The teaching team’s course materials include the instructor’s lecture decks and the teaching assistants’ midterm review and problem-solving handouts. The lecture slides are in PowerPoint format. The assignment handouts, review, and problem-solving sheets are PDFs, primarily in Persian.
+The teaching team’s course materials include the instructor’s lecture decks and the teaching assistants’ midterm review and problem-solving handouts. The lecture slides are available as PDFs and original PowerPoint decks. The assignment handouts, review, and problem-solving sheets are PDFs, primarily in Persian.
