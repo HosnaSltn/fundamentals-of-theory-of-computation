@@ -1,7 +1,5 @@
 # Lecture slides
 
-The six subjects below follow the order of the slide folders. Chapter references are to the [seventh edition of the course textbook](../textbook/formal-languages-and-automata-7e.pdf). The [PowerPoint originals](powerpoint/) are available for download.
-
 ## Foundations
 
 <table>
