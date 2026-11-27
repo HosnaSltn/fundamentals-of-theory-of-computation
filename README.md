@@ -1,6 +1,6 @@
 <h1 align="center"><img src="assets/course-banner.png" alt="Fundamentals of Theory of Computation" width="100%"></h1>
 
-This repository brings together the materials for **Fundamentals of Theory of Computation**, from finite automata and formal languages to Turing machines, decidability, and computational complexity.
+Course materials for **Fundamentals of Theory of Computation**, taught by Dr. Mohsen Alambardar at the [University of Isfahan](https://www.ui.ac.ir/) in Fall 2026 (semester 1405–06).
 
 ## Course materials
 
@@ -22,17 +22,11 @@ This repository brings together the materials for **Fundamentals of Theory of Co
 
 ## Lecture slides
 
-<table>
-  <tr>
-    <td width="64%" valign="middle">
-      <p>The lecture decks are available as PDFs, grouped by subject. The slide guide summarizes each topic, points to the relevant textbook chapters, and links to the original PowerPoint decks.</p>
-      <p><a href="slides/README.md">Browse the lecture slides</a></p>
-    </td>
-    <td width="36%" align="center">
-      <a href="slides/03-context-free-languages/pda.pdf"><img src="assets/lecture-slide-preview.png" width="244" alt="Lecture slide showing a pushdown automaton reading an input and updating its stack"></a>
-    </td>
-  </tr>
-</table>
+The lecture decks are available as PDFs, grouped by subject. The slide guide summarizes each topic, points to the relevant textbook chapters, and links to the original PowerPoint decks.
+
+[Browse the lecture slides](slides/README.md)
+
+<a href="slides/README.md"><img src="assets/lecture-slide-preview.png" alt="Four course slides showing a DFA transition graph, a pushdown automaton, a Turing machine tape, and graph gadgets in the reduction to Vertex Cover." width="100%"></a>
 
 ## Assignments
 
